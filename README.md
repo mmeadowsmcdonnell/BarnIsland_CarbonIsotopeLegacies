@@ -51,7 +51,7 @@ mgN = Mass of N in sample (mg)
  ----------------------------------------
 ### Soil respiration fluxes (CO2, CH4) and δ13CO2 and δ13CH4 values:
 
-*file name: Soilrespiration_fluxes_Aug2021.csv*
+*file name: Soilrespiration_fluxes_d13Cvalues_Aug2021.csv*
 
 plot	= Plot number (1-5 were in _Phragmites_ zone, 6-10 were in _Spartina_ zone)
 
