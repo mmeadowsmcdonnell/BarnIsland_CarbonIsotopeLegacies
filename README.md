@@ -11,7 +11,7 @@
 
 *file name: Alkane_d13C.csv*
 
-Species.zone	 = 	Vegetation zone (phragmites = Phragmites australis, spartina = Spartina alterniflora)
+Species.zone	 = 	Vegetation zone (phragmites = _Phragmites australis_, spartina = _Spartina alterniflora_)
 
 Sample.type	 = 	Leaf, flower, or sediment sample
 
@@ -34,16 +34,16 @@ sample	= Biomass or sediment sample
 
 subsample.or.depth.cm	= Biomass type (leaf, flower, stem, litter, root, rhizome) or sediment depth (cm)
 
-percentC	= 
+percentC	= Percent C in sample
 
-percentN	= 
+percentN	= Percent N in sample
 
-d13C	= bulk δ13C values in per mil (0/00)
+d13C	= Bulk δ13C values in per mil (0/00)
 
-d15N	
+d15N	= Bulk δ15N values in per mil (0/00)
 
-rolledmass_mg	
+rolledmass_mg	= Mass of sample rolled in aluminum tin (mg)
 
-mgC	
+mgC	= Mass of C in sample (mg)
 
-mgN
+mgN = Mass of N in sample (mg)
