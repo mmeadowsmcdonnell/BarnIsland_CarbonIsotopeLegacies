@@ -7,12 +7,43 @@
 *See Meadows-McDonnell et al. for details on data collection methodology and processing.*
 
  ----------------------------------------
-### Mesocosm biomass, fluxes, soil characteristics, and water chemistry (2021 and 2022):
+### Alkane (leaf wax) δ13C values:
 
 *file name: Alkane_d13C.csv*
 
-TankID	 = 	Individual mesocosm ID
+Species.zone	 = 	Vegetation zone (phragmites = Phragmites australis, spartina = Spartina alterniflora)
 
-Species	 = 	Species treatment (Phragmites australis, Spartina alterniflora, or unvegetated)
+Sample.type	 = 	Leaf, flower, or sediment sample
 
-year	 = 	Sampling year
+Subsample.or.depth.cm	 = 	Leaf, flower, or sediment depth (cm)
+
+Carbon.number = Number of C atoms in each alkane chain
+
+d13C = δ13C of n-alkanes in per mil (0/00)
+
+ ----------------------------------------
+### Bulk δ13C and δ15N values:
+
+*file name: Bulk_d13C_d15N.csv*
+
+plot	= Plot number (1-5 were in _Phragmites_ zone, 6-10 were in _Spartina_ zone)
+
+species.zone	= Vegetation zone (phragmites = _Phragmites australis_, spartina = _Spartina alterniflora_)
+
+sample	= Biomass or sediment sample
+
+subsample.or.depth.cm	= Biomass type (leaf, flower, stem, litter, root, rhizome) or sediment depth (cm)
+
+percentC	= 
+
+percentN	= 
+
+d13C	= bulk δ13C values in per mil (0/00)
+
+d15N	
+
+rolledmass_mg	
+
+mgC	
+
+mgN
